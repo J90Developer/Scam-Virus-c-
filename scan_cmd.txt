@@ -1,0 +1,24 @@
+ El volumen de la unidad C no tiene etiqueta.
+ El n£mero de serie del volumen es: 742F-130D
+
+ Directorio de C:\Users\JuanDe\Documents\ANtv26
+
+13/06/2026  18:04    <DIR>          .
+13/06/2026  18:04    <DIR>          ..
+13/06/2026  18:04             1.090 Antivirus-C#.deps.json
+13/06/2026  18:04           267.264 Antivirus-C#.dll
+13/06/2026  18:04           162.304 Antivirus-C#.exe
+13/06/2026  18:04            17.784 Antivirus-C#.pdb
+13/06/2026  18:04               519 Antivirus-C#.runtimeconfig.json
+20/04/2026  16:31               421 Antv26 C#.deps.json
+20/04/2026  16:31           982.528 Antv26 C#.dll
+20/04/2026  16:31           162.304 Antv26 C#.exe
+20/04/2026  16:31            14.596 Antv26 C#.pdb
+20/04/2026  16:25               519 Antv26 C#.runtimeconfig.json
+03/04/2026  19:14           126.464 InTheHand.Net.Bluetooth.dll
+20/04/2026  16:44               740 scan_cmd.txt
+              12 archivos      1.736.533 bytes
+
+     Total de archivos en la lista:
+              12 archivos      1.736.533 bytes
+               2 dirs  41.540.255.744 bytes libres
